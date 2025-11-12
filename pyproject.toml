@@ -1,0 +1,30 @@
+[project]
+name = "tpp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "motty", email = "motty.mio2@gmail.com" }]
+dependencies = [
+  "google-api-python-client>=2.187.0",
+  "google-auth>=2.41.1",
+  "google-auth-httplib2>=0.2.1",
+  "google-auth-oauthlib>=1.2.3",
+  "google-generativeai>=0.8.5",
+  "notion-client>=2.7.0",
+  "pydantic>=2.12.4",
+  "pydantic-settings>=2.12.0",
+  "requests>=2.32.5",
+]
+
+[dependency-groups]
+dev = [
+  "mypy>=1.18.2",
+  "pytest>=9.0.0",
+  "pytest-cov>=7.0.0",
+  "ruff>=0.14.4",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.8,<0.10.0"]
+build-backend = "uv_build"
