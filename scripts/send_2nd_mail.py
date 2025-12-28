@@ -25,7 +25,7 @@ client = NotionClient(settings.NOTION_API_KEY, settings.NOTION_DATABASE_ID)
 items = client.get_database_items()
 if not items:
     exit(0)
-em = query_email(items, "example@mail.com")
+em = query_email(items, mail)
 
 for r in em:
     # print(r)
